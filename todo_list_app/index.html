@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Productivity Dashboard</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-list-check"></i>
+            <h2>TaskFlow</h2>
+        </div>
+
+        <ul class="menu">
+
+            <li class="active">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li>
+                <i class="fa-solid fa-list"></i>
+                My Tasks
+            </li>
+
+            <li>
+                <i class="fa-solid fa-calendar"></i>
+                Calendar
+            </li>
+
+            <li>
+                <i class="fa-solid fa-chart-line"></i>
+                Analytics
+            </li>
+
+            <li>
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="main-content">
+
+        <!-- Header -->
+
+        <header>
+
+            <div>
+
+                <h1>👋 Good Evening</h1>
+
+                <p id="date">
+                    Thursday, 16 July 2026
+                </p>
+
+            </div>
+
+            <div class="header-right">
+
+                <div id="clock">
+                    10:30 PM
+                </div>
+
+                <button id="themeBtn">
+                    🌙
+                </button>
+
+            </div>
+
+        </header>
+
+        <!-- Statistics -->
+
+        <section class="stats">
+
+            <div class="card">
+                <h3>Total Tasks</h3>
+                <h2 id="totalTask">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Completed</h3>
+                <h2 id="completedTask">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Pending</h3>
+                <h2 id="pendingTask">0</h2>
+            </div>
+
+            <div class="card">
+                <h3>Progress</h3>
+                <h2 id="progress">0%</h2>
+            </div>
+
+        </section>
+
+        <!-- Search -->
+
+        <section class="search-box">
+
+            <input
+            type="text"
+            id="searchInput"
+            placeholder="🔍 Search task...">
+
+        </section>
+
+        <!-- Add Task -->
+
+        <section class="task-form">
+
+            <h2>Add New Task</h2>
+
+            <input
+            type="text"
+            id="taskInput"
+            placeholder="Task Name">
+
+            <textarea
+            id="description"
+            placeholder="Description"></textarea>
+
+            <div class="row">
+
+                <select id="category">
+
+                    <option>Study</option>
+                    <option>Work</option>
+                    <option>Personal</option>
+                    <option>Shopping</option>
+                    <option>Fitness</option>
+
+                </select>
+
+                <select id="priority">
+
+                    <option>High</option>
+                    <option>Medium</option>
+                    <option>Low</option>
+
+                </select>
+
+            </div>
+
+            <input
+            type="date"
+            id="dueDate">
+
+            <button id="addBtn">
+                <i class="fa-solid fa-plus"></i>
+                Add Task
+            </button>
+
+        </section>
+
+        <!-- Task List -->
+
+        <section>
+
+            <h2>Today's Tasks</h2>
+
+            <div id="taskList">
+
+                <!-- Tasks will appear here -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
